@@ -1,0 +1,12 @@
+{
+  "mode": "win_local",
+  "host": "127.0.0.1",
+  "port": 8080,
+  "savegame_folder": "%LOCALAPPDATA%\\FactoryGame\\Saved\\SaveGames",
+  "session_name": "",
+  "selected_save": "",
+  "auto_detect_standard_paths": true,
+  "poll_interval_seconds": 5,
+  "output_json": "map_data.json",
+  "github_repo": "kallimiro92/FICSIT-Leitstand"
+}

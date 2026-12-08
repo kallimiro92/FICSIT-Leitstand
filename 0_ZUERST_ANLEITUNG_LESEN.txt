@@ -1,0 +1,31 @@
+====================================================================
+  FacMonitoring v1.0 - Anleitung / Setup Guide (DE & EN)
+====================================================================
+
+[DEUTSCH]
+1. Python 3 pruefen / einmalig installieren:
+   https://www.python.org/downloads/
+   WICHTIG: Haken setzen bei [x] "Add python.exe to PATH".
+2. ZIP-Datei komplett entpacken.
+3. Doppelklick auf "INSTALLIEREN.bat" (NICHT als Administrator).
+4. Ordner waehlen -> "Installieren / Ueberschreiben" klicken.
+5. Ueber das Desktop-Symbol "FacMonitoring" (FM-Icon) starten!
+   - Der Savegame-Ordner wird automatisch erkannt.
+   - Oben rechts kannst du zwischen Deutsch (DE) und Englisch (EN) wechseln.
+   - Deinstallieren jederzeit ueber "Deinstallieren.bat", das Setup-Fenster
+     oder Windows -> Einstellungen -> Installierte Apps ("FacMonitoring").
+
+[ENGLISH]
+1. Install Python 3 (if not installed):
+   https://www.python.org/downloads/
+   IMPORTANT: Check [x] "Add python.exe to PATH".
+2. Extract the ZIP archive completely.
+3. Double-click "INSTALLIEREN.bat" (do NOT run as Administrator).
+4. Choose install folder -> click "Installieren / Ueberschreiben".
+5. Launch via the "FacMonitoring" desktop shortcut (FM icon)!
+   - Switch between German (DE) and English (EN) in the top bar.
+   - Uninstall anytime via "Deinstallieren.bat", the installer window,
+     or Windows -> Settings -> Installed Apps ("FacMonitoring").
+
+Support / Voluntary Donations: https://paypal.me/Baschtestreamt
+Independent read-only savegame monitoring tool.

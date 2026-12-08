@@ -1,0 +1,10 @@
+# Lokale Laufzeitdaten & Spielstaende nicht hochladen
+map_data.json
+history_state.json
+notes.json
+*.sav
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
